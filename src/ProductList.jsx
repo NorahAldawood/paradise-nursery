@@ -129,9 +129,9 @@ function ProductList({ onHomeClick }) {
           cost: '$22',
         },
         {
-          name: 'Jade Plant',
-          image: 'https://cdn.pixabay.com/photo/2015/05/28/03/28/jade-plant-787476_1280.jpg',
-          description: 'Long-lived succulent needing infrequent watering.',
+          name: 'Haworthia',
+          image: 'https://images.unsplash.com/photo-1509423350716-97f9360b4e09?q=80&w=800&auto=format&fit=crop',
+          description: 'Compact succulent needing infrequent watering.',
           cost: '$16',
         },
       ],
